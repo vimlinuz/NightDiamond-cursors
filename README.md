@@ -7,9 +7,6 @@ These themes were collected and mirrored from various public sources for ease of
 
 ## Included themes
 
-All themes are converted from the Night Diamond v3.0 sets and include their
-animated bonus cursors and static cursor variants.
-
 - `NightDiamond-AmberOrange`
 - `NightDiamond-AmethystPurple`
 - `NightDiamond-EmeraldGreen`
@@ -18,14 +15,6 @@ animated bonus cursors and static cursor variants.
 - `NightDiamond-SapphireBlue`
 - `NightDiamond-TopazYellow`
 - `NightDiamond-ZirconCyan`
-
-The older legacy themes have been replaced by their v3.0 equivalents:
-
-| Legacy theme | Replacement |
-| --- | --- |
-| `NightDiamond-Blue` | `NightDiamond-SapphireBlue` |
-| `NightDiamond-Red` | `NightDiamond-RubyRed` |
-| `NightDiamond-Orange` | `NightDiamond-AmberOrange` |
 
 ## Attribution
 
