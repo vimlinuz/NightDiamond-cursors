@@ -5,6 +5,28 @@
 This repository contains a collection of NightDiamond family cursor themes for Linux desktops.  
 These themes were collected and mirrored from various public sources for ease of installation and preservation, especially for use with NixOS and Home Manager.
 
+## Included themes
+
+All themes are converted from the Night Diamond v3.0 sets and include their
+animated bonus cursors and static cursor variants.
+
+- `NightDiamond-AmberOrange`
+- `NightDiamond-AmethystPurple`
+- `NightDiamond-EmeraldGreen`
+- `NightDiamond-OpalWhite`
+- `NightDiamond-RubyRed`
+- `NightDiamond-SapphireBlue`
+- `NightDiamond-TopazYellow`
+- `NightDiamond-ZirconCyan`
+
+The older legacy themes have been replaced by their v3.0 equivalents:
+
+| Legacy theme | Replacement |
+| --- | --- |
+| `NightDiamond-Blue` | `NightDiamond-SapphireBlue` |
+| `NightDiamond-Red` | `NightDiamond-RubyRed` |
+| `NightDiamond-Orange` | `NightDiamond-AmberOrange` |
+
 ## Attribution
 
 **I am _not_ the original creator of these cursor themes.**  
@@ -29,7 +51,7 @@ in
     gtk.enable = true;
     x11.enable = true;
     package = nightdiamondCursors;
-    name = "NightDiamond-Blue"; # Or NightDiamond-Red, NightDiamond-Fusion
+    name = "NightDiamond-SapphireBlue"; # Or any other name from "Included themes" above
     size = 20;
   };
 }
@@ -52,7 +74,7 @@ in
   home.pointerCursor = {
     gtk.enable = true;
     x11.enable = true;
-    name = "NightDiamond-Red"; # Or NightDiamond-Blue, NightDiamond-Fusion
+    name = "NightDiamond-OpalWhite"; # Or any other name from "Included themes" above
     package = nightdiamondCursors;
     size = 20;
   };
